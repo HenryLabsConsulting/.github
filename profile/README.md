@@ -13,6 +13,9 @@ I help leadership teams turn messy operational data into reliable, decision-read
 
 ## Selected public work
 
+**[opspulse](https://github.com/HenryLabsConsulting/opspulse)**
+A deployed-shape operations-analytics app for a field-service company, on 100% synthetic data. A Python ETL pipeline loads a PostgreSQL star schema, a Next.js dashboard surfaces the KPIs, and an AI layer reads the latest week and writes a plain-language summary. Data, backend, frontend, AI, and infrastructure in one repo that runs with one `docker compose up`.
+
 **[powerbi-mcp-server](https://github.com/HenryLabsConsulting/powerbi-mcp-server)**
 An MCP server that gives Claude direct read and write access to Power BI `.pbip` projects. Seven tools, a TMDL parser, and deep-merge visual editing through natural language.
 
